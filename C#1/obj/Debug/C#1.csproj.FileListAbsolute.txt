@@ -1,0 +1,2 @@
+C:\gitbasics\subramanit\C#1\obj\Debug\C#1.csproj.AssemblyReference.cache
+C:\gitbasics\subramanit\C#1\obj\Debug\C#1.csproj.CoreCompileInputs.cache
